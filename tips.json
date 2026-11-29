@@ -1,47 +1,7 @@
 {
-  "updated": "2026-11-29 03:01",
+  "updated": "2026-11-29 12:51",
   "source": "ESPN fixtures, DraftKings odds; tennis estimated from ATP/WTA rankings",
   "tips": [
-    {
-      "id": "espn-185685",
-      "sport": "Tennis",
-      "league": "WTA Toray Pan Pacific Open Tennis",
-      "home": "Alexandra Eala",
-      "away": "Diana Shnaider",
-      "kickoff": "2026-10-30 05:00",
-      "pick": "Diana Shnaider to win",
-      "odds": 1.48,
-      "confidence": 64,
-      "analysis": "Alexandra Eala (#8) vs Diana Shnaider (#3), Quarterfinal. Diana Shnaider is rated 64% to win from the WTA rankings. No bookmaker odds in the feed: the odds shown are an estimate.",
-      "tier": "FREE",
-      "status": "WON",
-      "score": "6-2 6-7 4-6",
-      "eventId": "185685",
-      "espn": "tennis/wta",
-      "market": "ml",
-      "side": "away",
-      "line": null
-    },
-    {
-      "id": "espn-185778",
-      "sport": "Tennis",
-      "league": "WTA Curitiba Open",
-      "home": "Julia Riera",
-      "away": "Solana Sierra",
-      "kickoff": "2026-10-30 05:00",
-      "pick": "Solana Sierra to win",
-      "odds": 1.53,
-      "confidence": 62,
-      "analysis": "Julia Riera (#7) vs Solana Sierra (#3), Quarterfinal. Solana Sierra is rated 62% to win from the WTA rankings. No bookmaker odds in the feed: the odds shown are an estimate.",
-      "tier": "FREE",
-      "status": "LOST",
-      "score": "1-6 6-4 7-5",
-      "eventId": "185778",
-      "espn": "tennis/wta",
-      "market": "ml",
-      "side": "away",
-      "line": null
-    },
     {
       "id": "espn-185857",
       "sport": "Tennis",
@@ -10801,6 +10761,26 @@
       "line": null
     },
     {
+      "id": "espn-401910060",
+      "sport": "Basketball",
+      "league": "NBA",
+      "home": "Sacramento Kings",
+      "away": "Minnesota Timberwolves",
+      "kickoff": "2026-11-30 03:00",
+      "pick": "Timberwolves to win",
+      "odds": 1.31,
+      "confidence": 73,
+      "analysis": "Timberwolves are 73% favourites by the bookmaker odds (margin removed). Game total: 220.5 points.",
+      "tier": "FREE",
+      "status": "PENDING",
+      "score": null,
+      "eventId": "401910060",
+      "espn": "basketball/nba",
+      "market": "ml",
+      "side": "away",
+      "line": null
+    },
+    {
       "id": "espn-401875095",
       "sport": "Football",
       "league": "Serie A",
@@ -10901,6 +10881,26 @@
       "line": null,
       "combo": "combo-2026-11-30",
       "comboTitle": "Daily Combo"
+    },
+    {
+      "id": "espn-401879221",
+      "sport": "Football",
+      "league": "Premier League",
+      "home": "Coventry City",
+      "away": "Ipswich Town",
+      "kickoff": "2026-12-01 21:00",
+      "pick": "3+",
+      "odds": 1.69,
+      "confidence": 56,
+      "analysis": "The goal line points to an open game: over 2.5 goals is rated 56%. Bookmaker odds (margin removed): Coventry 42%, draw 26%, Ipswich 32%. Recent form: Coventry LWLWL, Ipswich DLLDD.",
+      "tier": "EXTRA",
+      "status": "PENDING",
+      "score": null,
+      "eventId": "401879221",
+      "espn": "soccer/eng.1",
+      "market": "total",
+      "side": "over",
+      "line": 2.5
     }
   ]
 }
