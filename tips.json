@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 05:09",
+  "updated": "2026-12-04 15:44",
   "source": "ESPN fixtures, DraftKings odds; tennis estimated from ATP/WTA rankings",
   "tips": [
     {
@@ -10719,6 +10719,66 @@
       "market": "total",
       "side": "under",
       "line": 2.5
+    },
+    {
+      "id": "espn-401876380",
+      "sport": "Football",
+      "league": "Ligue 1",
+      "home": "Stade Rennais",
+      "away": "Brest",
+      "kickoff": "2026-12-06 17:15",
+      "pick": "3+",
+      "odds": 1.62,
+      "confidence": 58,
+      "analysis": "The goal line points to an open game: over 2.5 goals is rated 58%. Bookmaker odds (margin removed): Rennes 48%, draw 25%, Brest 27%. Recent form: Rennes LLDLD, Brest WWWWL.",
+      "tier": "EXTRA",
+      "status": "PENDING",
+      "score": null,
+      "eventId": "401876380",
+      "espn": "soccer/fra.1",
+      "market": "total",
+      "side": "over",
+      "line": 2.5
+    },
+    {
+      "id": "espn-401875006",
+      "sport": "Football",
+      "league": "Serie A",
+      "home": "Juventus",
+      "away": "Udinese",
+      "kickoff": "2026-12-06 18:00",
+      "pick": "1",
+      "odds": 1.42,
+      "confidence": 66,
+      "analysis": "Juventus are favourites at home. Bookmaker odds (margin removed): Juventus 66%, draw 21%, Udinese 13%. Recent form: Juventus WLWWD, Udinese WDLLD.",
+      "tier": "FREE",
+      "status": "PENDING",
+      "score": null,
+      "eventId": "401875006",
+      "espn": "soccer/ita.1",
+      "market": "ml",
+      "side": "home",
+      "line": null
+    },
+    {
+      "id": "espn-401882784",
+      "sport": "Football",
+      "league": "La Liga",
+      "home": "Atlético Madrid",
+      "away": "Real Betis",
+      "kickoff": "2026-12-06 21:00",
+      "pick": "1",
+      "odds": 1.61,
+      "confidence": 59,
+      "analysis": "Atlético are favourites at home. Bookmaker odds (margin removed): Atlético 59%, draw 22%, Betis 19%. Recent form: Atlético LWWWL, Betis WLWDW.",
+      "tier": "EXTRA",
+      "status": "PENDING",
+      "score": null,
+      "eventId": "401882784",
+      "espn": "soccer/esp.1",
+      "market": "ml",
+      "side": "home",
+      "line": null
     }
   ]
 }
