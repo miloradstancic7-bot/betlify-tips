@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 13:36",
+  "updated": "2026-12-18 20:44",
   "source": "ESPN fixtures, DraftKings odds; tennis estimated from ATP/WTA rankings",
   "tips": [
     {
@@ -10510,8 +10510,8 @@
       "confidence": 64,
       "analysis": "Fenerbahce are favourites even away from home. Bookmaker odds (margin removed): Kasimpasa 16%, draw 20%, Fenerbahce 64%. Recent form: Kasimpasa WDLWW, Fenerbahce DDDWW.",
       "tier": "FREE",
-      "status": "PENDING",
-      "score": null,
+      "status": "LOST",
+      "score": "0-0",
       "eventId": "401888219",
       "espn": "soccer/tur.1",
       "market": "ml",
