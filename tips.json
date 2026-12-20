@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-20 05:52",
+  "updated": "2026-12-20 13:04",
   "source": "ESPN fixtures, DraftKings odds; tennis estimated from ATP/WTA rankings",
   "tips": [
-    {
-      "id": "espn-186798",
-      "sport": "Tennis",
-      "league": "WTA LP Open by IND",
-      "home": "Rebeka Masarova",
-      "away": "Laura Samson",
-      "kickoff": "2026-11-20 06:00",
-      "pick": "Laura Samson to win",
-      "odds": 1.45,
-      "confidence": 66,
-      "analysis": "Rebeka Masarova (#6) vs Laura Samson (#2), Quarterfinal. Laura Samson is rated 66% to win from the WTA rankings. No bookmaker odds in the feed: the odds shown are an estimate.",
-      "tier": "FREE",
-      "status": "LOST",
-      "score": "6-3 6-2",
-      "eventId": "186798",
-      "espn": "tennis/wta",
-      "market": "ml",
-      "side": "away",
-      "line": null
-    },
     {
       "id": "espn-401876395",
       "sport": "Football",
@@ -11590,6 +11570,26 @@
       "espn": "soccer/por.1",
       "market": "ml",
       "side": "away",
+      "line": null
+    },
+    {
+      "id": "espn-401885363",
+      "sport": "Football",
+      "league": "Primeira Liga",
+      "home": "Braga",
+      "away": "Académico de Viseu",
+      "kickoff": "2026-12-22 19:45",
+      "pick": "1",
+      "odds": 1.41,
+      "confidence": 66,
+      "analysis": "Braga are favourites at home. Bookmaker odds (margin removed): Braga 66%, draw 20%, Académico 13%. Recent form: Braga WLLWD, Académico DLLLW.",
+      "tier": "FREE",
+      "status": "PENDING",
+      "score": null,
+      "eventId": "401885363",
+      "espn": "soccer/por.1",
+      "market": "ml",
+      "side": "home",
       "line": null
     }
   ]
