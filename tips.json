@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-24 11:13",
+  "updated": "2026-12-24 19:41",
   "source": "ESPN fixtures, DraftKings odds; tennis estimated from ATP/WTA rankings",
   "tips": [
-    {
-      "id": "espn-401915380",
-      "sport": "Football",
-      "league": "Champions League",
-      "home": "Bodo/Glimt",
-      "away": "LASK Linz",
-      "kickoff": "2026-11-24 18:45",
-      "pick": "1",
-      "odds": 1.57,
-      "confidence": 61,
-      "analysis": "Bodo/Glimt are favourites at home. Bookmaker odds (margin removed): Bodo/Glimt 61%, draw 19%, LASK Linz 20%. Recent form: Bodo/Glimt WWDWL, LASK Linz WWWWL.",
-      "tier": "FREE",
-      "status": "WON",
-      "score": "1-0",
-      "eventId": "401915380",
-      "espn": "soccer/uefa.champions",
-      "market": "ml",
-      "side": "home",
-      "line": null
-    },
     {
       "id": "espn-401915294",
       "sport": "Football",
