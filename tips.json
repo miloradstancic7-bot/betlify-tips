@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-25 11:22",
+  "updated": "2026-12-25 19:41",
   "source": "ESPN fixtures, DraftKings odds; tennis estimated from ATP/WTA rankings",
   "tips": [
-    {
-      "id": "espn-401915293",
-      "sport": "Football",
-      "league": "Champions League",
-      "home": "Slavia Prague",
-      "away": "Villarreal",
-      "kickoff": "2026-11-25 18:45",
-      "pick": "3+",
-      "odds": 1.65,
-      "confidence": 58,
-      "analysis": "The goal line points to an open game: over 2.5 goals is rated 58%. Bookmaker odds (margin removed): Slavia Prague 30%, draw 25%, Villarreal 45%. Recent form: Slavia Prague LDLLL, Villarreal LWLLW.",
-      "tier": "EXTRA",
-      "status": "LOST",
-      "score": "0-1",
-      "eventId": "401915293",
-      "espn": "soccer/uefa.champions",
-      "market": "total",
-      "side": "over",
-      "line": 2.5
-    },
     {
       "id": "espn-401915292",
       "sport": "Football",
