@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 07:11",
+  "updated": "2026-12-30 15:12",
   "source": "ESPN fixtures, DraftKings odds; tennis estimated from ATP/WTA rankings",
   "tips": [
     {
@@ -9967,6 +9967,26 @@
       "line": null,
       "combo": "combo-2026-12-31",
       "comboTitle": "Daily Combo"
+    },
+    {
+      "id": "espn-401879182",
+      "sport": "Football",
+      "league": "Premier League",
+      "home": "Leeds United",
+      "away": "Everton",
+      "kickoff": "2027-01-01 21:00",
+      "pick": "0-2",
+      "odds": 1.74,
+      "confidence": 54,
+      "analysis": "A tight, low-scoring game is expected: under 2.5 goals is rated 54%. Bookmaker odds (margin removed): Leeds 54%, draw 26%, Everton 20%. Recent form: Leeds WLWDW, Everton DLLWL.",
+      "tier": "EXTRA",
+      "status": "PENDING",
+      "score": null,
+      "eventId": "401879182",
+      "espn": "soccer/eng.1",
+      "market": "total",
+      "side": "under",
+      "line": 2.5
     }
   ]
 }
