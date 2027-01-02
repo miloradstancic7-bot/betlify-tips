@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02 06:59",
+  "updated": "2027-01-02 14:34",
   "source": "ESPN fixtures, DraftKings odds; tennis estimated from ATP/WTA rankings",
   "tips": [
     {
@@ -9532,8 +9532,8 @@
       "confidence": 61,
       "analysis": "A tight, low-scoring game is expected: under 2.5 goals is rated 61%. Bookmaker odds (margin removed): Cagliari 35%, draw 32%, Genoa 33%. Recent form: Cagliari LDLLL, Genoa LLDLL.",
       "tier": "FREE",
-      "status": "PENDING",
-      "score": null,
+      "status": "LOST",
+      "score": "2-1",
       "eventId": "401875057",
       "espn": "soccer/ita.1",
       "market": "total",
@@ -9552,8 +9552,8 @@
       "confidence": 61,
       "analysis": "A tight, low-scoring game is expected: under 2.5 goals is rated 61%. Bookmaker odds (margin removed): Cagliari 35%, draw 32%, Genoa 33%. Recent form: Cagliari LDLLL, Genoa LLDLL.",
       "tier": "COMBO",
-      "status": "PENDING",
-      "score": null,
+      "status": "LOST",
+      "score": "2-1",
       "eventId": "401875057",
       "espn": "soccer/ita.1",
       "market": "total",
@@ -10511,6 +10511,46 @@
       "market": "ml",
       "side": "home",
       "line": null
+    },
+    {
+      "id": "espn-401882756",
+      "sport": "Football",
+      "league": "La Liga",
+      "home": "Real Betis",
+      "away": "Alavés",
+      "kickoff": "2027-01-04 21:00",
+      "pick": "3+",
+      "odds": 1.62,
+      "confidence": 59,
+      "analysis": "The goal line points to an open game: over 2.5 goals is rated 59%. Bookmaker odds (margin removed): Betis 57%, draw 23%, Alavés 21%. Recent form: Betis LWDDW, Alavés WWDDW.",
+      "tier": "EXTRA",
+      "status": "PENDING",
+      "score": null,
+      "eventId": "401882756",
+      "espn": "soccer/esp.1",
+      "market": "total",
+      "side": "over",
+      "line": 2.5
+    },
+    {
+      "id": "espn-401885400",
+      "sport": "Football",
+      "league": "Primeira Liga",
+      "home": "Estoril",
+      "away": "Maritimo",
+      "kickoff": "2027-01-04 21:15",
+      "pick": "3+",
+      "odds": 1.83,
+      "confidence": 50,
+      "analysis": "The goal line points to an open game: over 2.5 goals is rated 50%. Bookmaker odds (margin removed): Estoril 44%, draw 27%, Maritimo 29%. Recent form: Estoril DLWDL, Maritimo LDWLL.",
+      "tier": "EXTRA",
+      "status": "PENDING",
+      "score": null,
+      "eventId": "401885400",
+      "espn": "soccer/por.1",
+      "market": "total",
+      "side": "over",
+      "line": 2.5
     }
   ]
 }
